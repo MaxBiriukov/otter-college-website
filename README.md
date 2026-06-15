@@ -26,6 +26,8 @@ The goal of this project is to practice clean HTML structure, CSS styling, page 
 * Admissions section
 * Organized project structure
 * Cleaned portfolio-friendly content
+* Responsive layout for desktop and mobile screens
+* Optimized WebP image assets
 
 ## Project Structure
 

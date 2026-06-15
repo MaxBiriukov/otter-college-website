@@ -2,6 +2,10 @@
 
 A static landing page for a fictional college, rebuilt from an academic HTML/CSS assignment into a cleaner portfolio project.
 
+## Live Demo
+
+https://maxbiriukov.github.io/otter-college-website/
+
 ## Overview
 
 Otter College Website presents a fictional college with sections for academics, campus life, and admissions.
@@ -62,6 +66,14 @@ Further improvements may include adding screenshots and a small JavaScript featu
 
 
 ## How to Run
+
+### View Online
+
+Open the live demo:
+
+https://maxbiriukov.github.io/otter-college-website/
+
+### Run Locally
 
 1. Download or clone the repository.
 2. Open the project folder in Visual Studio Code.

@@ -243,6 +243,11 @@ footer {
    =============================== */
 
 @media (max-width: 768px) {
+
+  body {
+    font-size: 15px;
+  }
+
   header {
     position: static;
     height: auto;
@@ -291,4 +296,14 @@ footer {
   footer {
     padding: 20px 12px;
   }
+
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+
+  main section h2 {
+    font-size: 1.4rem;
+  }
+
 }

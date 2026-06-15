@@ -43,6 +43,10 @@ a {
   text-decoration: none;
 }
 
+/* ===============================
+   3. Header and Navigation
+   =============================== */
+
 header {
   position: fixed;                   
   top: 0;
@@ -51,11 +55,11 @@ header {
   padding: 15px 40px;
   background-image: linear-gradient(
     to right,
-    rgb(139, 79, 37),
-    rgb(50, 29, 14)
+    var(--color-primary),
+    var(--color-primary-dark)
   );                                 
   color: white;
-  box-shadow: 10px 10px 10px black;  
+  box-shadow: var(--shadow-soft);  
   z-index: 1000;
   height: 120px;
 }
@@ -63,8 +67,8 @@ header {
 header h1 {
   margin: 0;
   font-size: 2.5em;
-  color: #78bc39;
-  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  color: var(--color-accent);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.35);
 }
 
 #collegelogo {
@@ -95,12 +99,12 @@ header nav li a {
 }
 
 header nav li a:hover {
-  background-color: #78bc39;
-  color: black;
+  background-color: var(--color-accent);
+  color: var(--color-primary-dark);
 }
 
 header nav li a:focus {
-  outline: 2px dashed #78bc39;        
+  outline: 2px dashed var(--color-accent);        
   outline-offset: 2px;
 }
 

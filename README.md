@@ -1,0 +1,69 @@
+# Otter College Website
+
+A static landing page for a fictional college, rebuilt from an academic HTML/CSS assignment into a cleaner portfolio project.
+
+## Overview
+
+Otter College Website presents a fictional college with sections for academics, campus life, and admissions.
+
+The goal of this project is to practice clean HTML structure, CSS styling, page organization, and basic Git/GitHub workflow while turning a college assignment into a more portfolio-ready frontend project.
+
+## Technologies Used
+
+* HTML
+* CSS
+* Git
+* GitHub Desktop
+* Visual Studio Code
+* Live Server
+
+## Features
+
+* Landing page for a fictional college
+* Navigation menu
+* Academics section
+* Campus life section with images
+* Admissions section
+* Organized project structure
+* Cleaned portfolio-friendly content
+
+## Project Structure
+
+```text
+otter-college-website/
+  index.html
+  assets/
+    css/
+      main.css
+    img/
+```
+
+## Image Assets and AI Use
+
+The Otter College logo was designed by the author using Canva. Some additional images used in this project are AI-generated or used as visual placeholders for educational and portfolio purposes. They do not represent a real college, real campus, or real students.
+
+
+## Project Status
+
+Work in progress.
+
+The original academic assignment has been cleaned by removing assignment-specific files, validation links, reflection pages, and course-related submission content.
+
+## Planned Improvements
+
+* Improve responsive design for mobile screens
+* Refine spacing, typography, and visual hierarchy
+* Improve the hero section design
+* Polish the footer
+* Add screenshots to the README
+* Consider adding a small JavaScript feature, such as a mobile menu or FAQ accordion
+
+## How to Run
+
+1. Download or clone the repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` with Live Server.
+
+## Author
+
+Created by Maksim Biriukov.

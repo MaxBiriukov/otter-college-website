@@ -45,18 +45,18 @@ The Otter College logo was designed by the author using Canva. Some additional i
 
 ## Project Status
 
-The main cleanup and responsive layout improvements are complete.
+The main cleanup, responsive layout improvements, and image optimization are complete.
 
-The project has been refactored from its original academic assignment version by removing assignment-specific files, improving the page structure, organizing CSS styles, adding responsive design, updating image alt text, and improving the overall visual presentation.
+The project has been refactored from its original academic assignment version by removing assignment-specific files, improving the page structure, organizing CSS styles, adding responsive design, updating image alt text, optimizing image assets, and improving the overall visual presentation.
 
-Further improvements may include adding screenshots, optimizing image assets, and adding a small JavaScript feature.
+Further improvements may include adding screenshots and a small JavaScript feature.
 
 ## Planned Improvements
 
 * Add screenshots to the README
-* Optimize image assets for faster loading
 * Add a small JavaScript feature, such as a mobile menu or FAQ accordion
 * Continue minor visual polish
+
 
 
 ## How to Run

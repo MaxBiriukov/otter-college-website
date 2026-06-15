@@ -153,7 +153,7 @@ main section p {
    5. Images and Figures
    =============================== */
 
-.img_1 {
+.hero-image {
   width: 100%;
   border: 3px solid var(--color-primary);
   border-radius: 6px;
@@ -163,20 +163,20 @@ figure {
   margin: 20px 0;
 }
 
-.campus_figure {
+.campus-gallery {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
   justify-content: center;
 }
 
-.campus_img {
+.campus-image {
   width: min(100%, 420px);
   border: 3px solid var(--color-primary);
   border-radius: 6px;
 }
 
-.campus_figure figcaption {
+.campus-gallery figcaption {
   flex-basis: 100%;
   margin-top: 4px;
   color: var(--color-muted);
@@ -188,13 +188,11 @@ figure {
    6. Lists and Button
    =============================== */
 
-.choose_reasons,
-.love_reasons {
+.feature-list {
   padding-left: 20px;
 }
 
-.choose_reasons li,
-.love_reasons li {
+.feature-list li {
   margin-bottom: 8px;
   padding: 8px 10px;
   background-color: rgba(111, 143, 90, 0.12);
@@ -202,25 +200,28 @@ figure {
   border-radius: 4px;
 }
 
-.apply_button {
+.button {
   display: inline-block;
   margin-top: 12px;
   padding: 10px 18px;
-  background-color: var(--color-primary);
-  color: white;
-  border: 1px solid var(--color-primary-dark);
   border-radius: 6px;
   box-shadow: var(--shadow-soft);
   font-weight: 600;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.apply_button:hover {
+.button-primary {
+  background-color: var(--color-primary);
+  color: white;
+  border: 1px solid var(--color-primary-dark);
+}
+
+.button-primary:hover {
   background-color: var(--color-primary-dark);
   transform: translateY(-1px);
 }
 
-.apply_button:focus {
+.button-primary:focus {
   outline: 2px solid var(--color-accent);
   outline-offset: 3px;
 }

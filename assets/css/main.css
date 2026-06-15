@@ -184,42 +184,45 @@ figure {
   text-align: center;
 }
 
+/* ===============================
+   6. Lists and Button
+   =============================== */
+
+.choose_reasons,
+.love_reasons {
+  padding-left: 20px;
+}
+
 .choose_reasons li,
 .love_reasons li {
-  padding: 6px 4px;
-}
-
-.choose_reasons li:nth-child(odd),
-.love_reasons li:nth-child(odd) {
-  background-color: #78bc39;
-  color: black; 
-}
-
-.choose_reasons li:nth-child(even),
-.love_reasons li:nth-child(even) {
-  background-color:  #2c5b29;
-  color: white;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  background-color: rgba(111, 143, 90, 0.12);
+  border-left: 4px solid var(--color-accent);
+  border-radius: 4px;
 }
 
 .apply_button {
   display: inline-block;
-  margin-top: 10px;
-  padding: 8px 16px;
-  background-color: #78bc39;          
+  margin-top: 12px;
+  padding: 10px 18px;
+  background-color: var(--color-primary);
   color: white;
-  text-decoration: none;
+  border: 1px solid var(--color-primary-dark);
   border-radius: 6px;
-  border: 1px solid #2c5b29;
-  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  box-shadow: var(--shadow-soft);
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .apply_button:hover {
-  background-color: #2c5b29;
+  background-color: var(--color-primary-dark);
+  transform: translateY(-1px);
 }
 
 .apply_button:focus {
-  outline: 2px solid #2c5b29;
-  outline-offset: 2px;
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
 footer {
